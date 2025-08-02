@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: highton
+
+  ai:
+    openai:
+      api-key: ${GEMINI_API_KEY}
+      chat:
+        base-url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+        options:
+          model: "gemini-2.0-flash"
+          temperature: 0.0
+        completions-path: "/chat/completions"
